@@ -1,0 +1,11 @@
+drops {
+  android_build_drop {
+    build_id: "12742234"
+    target: "raviole"
+    source_file: "max77779_pmic_pinctrl.ko"
+  }
+  dest_file: "trunk-12742234/max77779_pmic_pinctrl.ko"
+  version: "12742234"
+  version_group: "kernel-and-modules"
+  git_project: "device/google/raviole-kernels/6.1"
+}
